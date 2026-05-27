@@ -209,7 +209,7 @@ Bygg ett nätverksinventeringsverktyg.
 - Använd funktioner
 - Felhantering
 
-## VG
+## Bättre
 
 - Portskanning
 - Baslinjer
