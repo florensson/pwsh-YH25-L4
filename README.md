@@ -1,4 +1,4 @@
-# Lektion 3 - PowerShell nätverksinventering
+# Lektion 4 - PowerShell nätverksinventering
 
 ## Mål
 
